@@ -1,0 +1,19 @@
+{
+  "name": "oracle-verified-performance-wave",
+  "version": "1.0.0",
+  "description": "Automated code quality linter for Drips rewards",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "axios": "1.7.2"
+  },
+  "devDependencies": {
+    "typescript": "5.4.5",
+    "ts-node": "10.9.2",
+    "@types/node": "20.14.2"
+  }
+}
